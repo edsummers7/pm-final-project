@@ -9,7 +9,7 @@ If we do nothing for 12 months, StreamLine keeps adding titles while engagement 
 The user scrolls a 15,000-title library without finding anything they want, gives up, and goes to Google, a friend's recommendation or a competitor's curated picks to decide what to watch. Any small frustration is enough to send them there, and many don't return.
 
 ## Problem hook
-Too many titles not enough time. The user scrolls a 15,000-title library without finding anything they want, gives up, and goes to Google, a friend's recommendation or a competitor's curated picks to decide what to watch. Any small frustration is enough to send them there, and many don't return.
+Too many titles not enough time. The user scrolls a 15,000-title library without finding anything they want, gives up, and goes to a streaming competitor, youtube or DVD. Any small frustration is enough to send them there, and many don't return.
 
 ## Value proposition
 For Viewers who feel overwhelmed by a huge library, including the loyal, high-value viewers who care most about discovery, we will  curate a Spotlight of hand-picked titles around what they want, and help them branch into something new, so they find something worth watching because engagement has plateaued and churn is rising while smaller curated services are gaining ground, so the longer we wait, the more of these viewers we lose to them.
